@@ -9,6 +9,7 @@ Original file is located at
 
 # Dataset found at https://grouplens.org/datasets/movielens/latest/
 # and https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata
+import utils.session
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
